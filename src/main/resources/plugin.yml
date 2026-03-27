@@ -1,0 +1,4 @@
+name: GungensApiService
+version: '1.0-SNAPSHOT'
+main: com.obsydian.gungensApiService.GungensApiService
+api-version: '1.21'

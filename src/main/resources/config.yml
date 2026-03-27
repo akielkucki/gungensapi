@@ -1,0 +1,10 @@
+# GungensApiService Configuration
+
+# API authentication key - required for all protected endpoints
+# Clients must send: Authorization: Basic base64(<any-username>:<this-key>)
+api:
+  key: "CHANGE-ME"
+
+# Stripe configuration
+stripe:
+  secret-key: "sk_test_BQokikJOvBiI2HlWgH4olfQ2"
